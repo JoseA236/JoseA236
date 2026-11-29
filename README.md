@@ -30,7 +30,7 @@ I'm currently studying Computer Engineering at Universidad Europea del Atlántic
     <td width="60%" valign="middle">
       <h3>Dungeon Escape</h3>
       <p>
-        Dungeon Escape is an interactive, narrative video game in which the player chooses their own path in order to escape the dungeon. This project helped me understand variables, constants, conditional statements and how to manage user input. I decided to develop it because I love video games and I wanted to see what I was able to do with what I'd been learning! 🎮
+        Dungeon Escape is an interactive, narrative video game in which the player chooses their own path in order to escape the dungeon. This project helped me understand variables, constants, conditional statements and how to manage user input. 🎮
       </p>
       <p>
         <code>Java</code>
@@ -86,11 +86,8 @@ I'm currently studying Computer Engineering at Universidad Europea del Atlántic
 <!-- Contribution snake -->
 
 ## Beyond the code
-When I'm not coding, you'll probably find me... 
+When I'm not coding, you'll probably find me taking photos, listening to music, reading, gaming...
 
-| Taking Photos | Listening to Music | Reading | Gaming |
-| :---: | :---: | :---: | :---: |
-
-Or doomscrolling to infinity. You never know... :shrug:
+Or doomscrolling to infinity. You never know :shrug:
 
 <!-- Closing pixel art illustration -->
