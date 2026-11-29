@@ -6,21 +6,6 @@
 ## About me
 I'm currently studying Computer Engineering at Universidad Europea del Atlántico. I've always been passionate about technology, and I'm excited to start this new chapter as a developer. But what I'm most looking forward to is building tons of cool projects!! :sunglasses: :boom: :fire:
 
-## My learning journey
-
-### Chapter 01 — First Year
-<p align="center">
-  <img src="Chapter-01.png" width="500" alt="The beginning of my journey">
-</p>
-
-
-I had limited programming experience before starting university. I was deep into **tutorial hell** and never got out.
-
-But ever since starting my studies, I've been able to develop my own programs without following any tutorials! And now that I'm learning the basics of Java, I'm building little projects and expanding them as I see new concepts.
-
-By the end of this first year, I'd like to have made many different programs, and also have a polished version of my own video game, Dungeon Escape! :eyes:
-
-
 ## Languages & tools
 
 ### Currently learning
