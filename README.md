@@ -7,14 +7,7 @@
 I'm currently studying Computer Engineering at Universidad Europea del Atlántico. I've always been passionate about technology, and I'm excited to start this new chapter as a developer. But what I'm most looking forward to is building tons of cool projects!! :sunglasses: :boom: :fire:
 
 ## Languages & tools
-
-### Currently learning
-
-![Languages](https://skillicons.dev/icons?i=java&theme=dark)
-
-### Tools I use
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,md&theme=dark)
+![Languages & tools](https://skillicons.dev/icons?i=java,git,github,vscode,md&theme=dark)
 
 
 ## Featured projects
@@ -30,7 +23,7 @@ I'm currently studying Computer Engineering at Universidad Europea del Atlántic
     <td width="60%" valign="middle">
       <h3>Dungeon Escape</h3>
       <p>
-        Dungeon Escape is an interactive, narrative video game in which the player chooses their own path in order to escape the dungeon. This project helped me understand variables, constants, conditional statements and how to manage user input. 🎮
+        An interactive text adventure where every decision shapes your journey through a mysterious dungeon. :key:
       </p>
       <p>
         <code>Java</code>
@@ -53,7 +46,7 @@ I'm currently studying Computer Engineering at Universidad Europea del Atlántic
       <h3>Midnight Maze</h3>
       <p>
         A retro-inspired maze game where the player collects
-        fragments of light while avoiding ghosts. The objective is to collect all light fragments. 
+        fragments of light while avoiding ghosts. The objective is to collect all light fragments. :waxing_crescent_moon:
       </p>
       <p>
         <code>Java</code>
