@@ -74,7 +74,12 @@ I'm currently studying Computer Engineering at Universidad Europea del Atlántic
     alt="Most Used Languages" />
 </p>
 
-<!-- Top languages -->
+<p align="center">
+  <img width="98%"
+    src="https://gh-heat.anishroy.com/api/JoseA236/svg?darkMode=true&transparent=true&colors=19263B,263B59,45658D,648BBC,8FAFD6"
+    alt="GitHub Contributions" />
+</p>
+
 
 <!-- Contribution snake -->
 
