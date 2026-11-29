@@ -87,6 +87,18 @@ By the end of this first year, I'd like to have made many different programs, an
 
 <!-- GitHub stats -->
 
+
+<p align="center">
+  <img height="270" align="center"
+    src="https://github-readme-stats.vercel.app/api?username=JoseA236&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&bg_color=0D1729&title_color=8FAFD6&text_color=CBD5E1&icon_color=D4AA70&border_color=263B59"
+    alt="GitHub Stats" />
+  <img height="270" align="center"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseA236&layout=donut&bg_color=0D1729&title_color=8FAFD6&text_color=CBD5E1&border_color=263B59"
+    alt="Most Used Languages" />
+</p>
+
+
+
 <!-- Top languages -->
 
 <!-- Contribution snake -->
