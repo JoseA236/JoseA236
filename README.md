@@ -34,25 +34,54 @@ By the end of this first year, I'd like to have made many different programs, an
 
 ## Featured projects
 
-### Dungeon Escape
-
-<!-- Project cover -->
-
-<!-- Project description -->
-Dungeon Escape is an interactive, narrative video game in which the player chooses their own path in order to escape the dungeon. This project helped me understand variables, constants, conditional statements and how to manage user input. I decided to develop it because I love video games and I wanted to see what I was able to do with what I'd been learning! :video_game:
-
-- **Language:** Java
-- **Status:** In development
-
-### Grade Calculator
-
-<!-- Project cover -->
-
-<!-- Project description -->
-A program in which the user enters their subjects and their grades, and they receive various insights. This project taught me how to use loops, arrays, and methods. 
-
-- **Language:** Java
-- **Status:** Completed (as of now)
+<table>
+  <tr>
+    <td width="40%" valign="middle">
+      <a href="https://github.com/JoseA236/Dungeon-Escape">
+        <img src="./assets/projects/Dungeon-Escape-README.png"
+             width="100%" alt="Dungeon Escape">
+      </a>
+    </td>
+    <td width="60%" valign="middle">
+      <h3>Dungeon Escape</h3>
+      <p>
+        Dungeon Escape is an interactive, narrative video game in which the player chooses their own path in order to escape the dungeon. This project helped me understand variables, constants, conditional statements and how to manage user input. I decided to develop it because I love video games and I wanted to see what I was able to do with what I'd been learning! 🎮
+      </p>
+      <p>
+        <code>Java</code>
+        <code>Game Logic</code>
+      </p>
+      <p><i>In development</i></p>
+      <a href="https://github.com/JoseA236/Dungeon-Escape">
+        View repository
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="40%" valign="middle">
+      <a href="https://github.com/JoseA236/Midnight-Maze">
+        <img src="./assets/projects/midnight-maze.png"
+             width="100%" alt="Midnight Maze">
+      </a>
+    </td>
+    <td width="60%" valign="middle">
+      <h3>Midnight Maze</h3>
+      <p>
+        A retro-inspired maze game where the player collects
+        fragments of light while avoiding ghosts. The objective is to collect all light fragments. 
+      </p>
+      <p>
+        <code>Java</code>
+        <code>2D Arrays</code>
+        <code>Game Logic</code>
+      </p>
+      <p><i>In development</i></p>
+      <a href="https://github.com/JoseA236/Midnight-Maze">
+        View repository
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## GitHub activity
 
