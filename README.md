@@ -51,7 +51,7 @@ By the end of this first year, I'd like to have made many different programs, an
         <code>Java</code>
         <code>Game Logic</code>
       </p>
-      <p><i>In development</i></p>
+      <p><i>In early development</i></p>
       <a href="https://github.com/JoseA236/Dungeon-Escape">
         View repository
       </a>
@@ -75,7 +75,7 @@ By the end of this first year, I'd like to have made many different programs, an
         <code>2D Arrays</code>
         <code>Game Logic</code>
       </p>
-      <p><i>In development</i></p>
+      <p><i>In early development</i></p>
       <a href="https://github.com/JoseA236/Midnight-Maze">
         View repository
       </a>
