@@ -38,7 +38,7 @@ By the end of this first year, I'd like to have made many different programs, an
   <tr>
     <td width="40%" valign="middle">
       <a href="https://github.com/JoseA236/Dungeon-Escape">
-        <img src="./assets/projects/Dungeon-Escape-README.png"
+        <img src="./assets/projects/Dungeon_Escape_Portada.png"
              width="100%" alt="Dungeon Escape">
       </a>
     </td>
@@ -60,7 +60,7 @@ By the end of this first year, I'd like to have made many different programs, an
   <tr>
     <td width="40%" valign="middle">
       <a href="https://github.com/JoseA236/Midnight-Maze">
-        <img src="./assets/projects/midnight-maze.png"
+        <img src="./assets/projects/Midnight-Maze.png"
              width="100%" alt="Midnight Maze">
       </a>
     </td>
